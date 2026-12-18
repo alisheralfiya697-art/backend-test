@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Backtesting Tool",
+  "description": "Python SMA Crossover Stock Market Backtesting Assessment Project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
